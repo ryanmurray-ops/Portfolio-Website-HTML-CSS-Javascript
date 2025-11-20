@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryan Murray | Software Development Portfolio</title>
+
+    <!-- Link to Style Sheet-->
+    <link rel="stylesheet" href="./styles/styles.css" />
+
+    <!-- Link to Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1><a href="./index.html" aria-label="Ryan Murray">RM</a></h1>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="hamburger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./portfolio.html">Portfolio</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-container" aria-label="Introduction">
+            <h2>Ryan Murray</h2>
+            <p>Apprentice Software Engineer</p>
+            <img class="hero-img" src="./resources/ryan.png" alt="Photo of Ryan Murray, Apprentice Software Developer">
+            <h3 id="typewriter"></h3>
+            <button><a href="./contact.html"></a>Let's Chat</button>
+        </section>
+
+        <section class="portfolio-slider" aria-label="Portfolio Slider">
+            <h2>From Concept to Code</h2>
+
+            
+            <input type="radio" name="slide" id="slide1" checked aria-controls="slide1">
+            <input type="radio" name="slide" id="slide2" aria-controls="slide2">
+            <input type="radio" name="slide" id="slide3" aria-controls="slide3">
+            
+
+            <div class="slides">
+                <div class="slide" id="slide1">
+                    <img src="https://placehold.co/800x500/333/FFF?text=Project+1" alt="Project 1 placeholder">
+                </div>
+                <div class="slide" id="slide2">
+                    <img src="https://placehold.co/800x500/555/EEE?text=Project+2" alt="Project 2 placeholder">
+                </div>
+                <div class="slide" id="slide3">
+                    <img src="https://placehold.co/800x500/777/FFF?text=Project+3" alt="Project 3 placeholder">
+                </div>
+            </div>
+        
+            <div class="slider-selectors">
+                <label for="slide1"></label>
+                <label for="slide2"></label>
+                <label for="slide3"></label>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ryan Murray</p>
+    </footer>
+    
+    
+
+    <script src="./scripts/script.js"></script>
+</body>
+</html>
